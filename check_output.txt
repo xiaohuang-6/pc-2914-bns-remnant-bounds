@@ -1,0 +1,20 @@
+PC-2914 BNS MERGER REMNANT BOUNDS PARTIAL RESULT VERIFIED
+flint_dps: 80
+bundle: solve_cpp_sha256=3a6870016b479a0a shards=16 raw_bytes=111130 gz_bytes=17364
+shard_audit: traj=1290240 sens=240 tracks=256 prompt_062=26784 prompt_088=28224 max_munif_rel=2.87e-08 max_res_diff=2.19e-16 max_sens_rel=3.19e-08 max_track_rel=2.45e-07 max_bb_cap_err=8.45e-05
+audit_anomalies: low_tmax_shards=5 overshoot_shards=5 heating_tracks=122/160
+thm1_fermi_liquid: Gth_sat(0.62)=[2.103666,2.103667] Gth_sat(0.88)=[1.768666,1.768667] Gth_2sat(0.62)=[2.329402,2.329403] Gth_2sat(0.88)=[1.834371,1.834372] extra_2sat(0.62)=[0.242911,0.242912]
+thm1_ye_and_maxwell: P_th_ratio(0.10->0.04)=[1.076153,1.076154] solve_maxwell_rel_err=[0.445391,0.445392]
+thm2_gr_bounds: buchdahl=4/9 causal_Cmax=0.35395 ec_ratio=3.028 M_RR(2.7e14)=[4.0713,4.0714] M_RR(4.6e14)=[3.1191,3.1192] M_RR(5.0e14)=[2.9918,2.9919]
+thm2_read09_tov: buggy_mtov_rel=1.52e-04 buggy_r14_repro_km=0.0005 corr_pp_max_dr14_km=0.0074
+read09_SLy: Mg=2.048(ref=2.049) Mb=2.428 R14=11.710(bug=11.322,ref=11.736) Mth_BBJ13=2.939 Munif_BR16=2.464
+read09_APR4: Mg=2.188(ref=2.213) Mb=2.658 R14=11.318(bug=10.825,ref=11.428) Mth_BBJ13=2.944 Munif_BR16=2.632
+read09_MPA1: Mg=2.456(ref=2.461) Mb=2.995 R14=12.436(bug=12.028,ref=12.473) Mth_BBJ13=3.268 Munif_BR16=2.955
+read09_H4: Mg=2.014(ref=2.032) Mb=2.298 R14=13.954(bug=14.347,ref=13.774) Mth_BBJ13=3.221 Munif_BR16=2.422
+read09_ALF2: Mg=1.976(ref=2.086) Mb=2.284 R14=12.699(bug=12.156,ref=13.188) Mth_BBJ13=3.058 Munif_BR16=2.377
+read09_MS1: Mg=2.753(ref=2.767) Mb=3.303 R14=14.924(bug=16.329,ref=14.918) Mth_BBJ13=3.854 Munif_BR16=3.312
+thm3_cooling_lb: Lbb9=[3.7611,3.7612]e53 Erad30ms=[0.00631,0.00632]Msun Eth40(0.62)=[0.0807,0.0808] Eth40(0.88)=[0.1530,0.1531] Tnu30(0.62)=[15.84,15.85] Tnu30(0.88)=[18.58,18.59] tau_visc_a002=[15.05,15.06]ms Pi_062_9=[19.12,19.13]
+thm3_tcool_40to20_ms: m0.62_T12=[91.09,91.10] m0.62_T6=[1457.53,1457.54] m0.62_T9=[287.90,287.91] m0.88_T12=[172.57,172.58] m0.88_T6=[2761.25,2761.26] m0.88_T9=[545.43,545.44]
+thm4_keh_audit: cst_re_ok=1.000000 mono_phi0=-0.519012(rel=0.0380) mono_phi1=-0.353163(rel=0.0595)
+tamper_tests: 14/14 PASSED
+privacy_and_hygiene: PASS (text_files=9, gz_files=16, 0 CRLF, 0 trailing ws, 0 draft markers, 0 blocked hashes, 0 __pycache__)

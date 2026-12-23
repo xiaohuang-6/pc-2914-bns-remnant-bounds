@@ -1,0 +1,103 @@
+{
+  "problem": "PC-002914",
+  "short_id": "PC-2914",
+  "claim": "partial result",
+  "problem_status": "open",
+  "repo_slug": "pc-2914-bns-remnant-bounds",
+  "bundle": {
+    "solve_cpp_sha256": "3a6870016b479a0a",
+    "num_shards": 16,
+    "raw_bytes": 111130,
+    "gz_bytes": 17364,
+    "total_trajectories": 1290240,
+    "total_sensitivity_points": 240,
+    "total_sample_tracks": 256
+  },
+  "shard_audit": {
+    "totals_actual": {
+      "prompt_collapse": 440064,
+      "hmns_delayed_collapse": 248400,
+      "smns": 462216,
+      "stable_ns": 139560
+    },
+    "totals_pure_fallback": {
+      "prompt_collapse": 440064,
+      "hmns_delayed_collapse": 242400,
+      "smns": 468216,
+      "stable_ns": 139560
+    },
+    "task0_rogue_pothole": {
+      "grid_point": {"s_th": 0.5, "a_inv": 0.0},
+      "best_mb_msun": 2.25636,
+      "tov_cold_bary_msun": 2.38906,
+      "floor_mb_msun": 2.89216,
+      "fake_hmns_added": 6000,
+      "t_coll_mean_fb_ms": 318.44,
+      "t_coll_mean_shard_ms": 630.24
+    },
+    "prompt_count_mstar0_062": 26784,
+    "prompt_count_mstar0_088": 28224,
+    "max_munif_rel_vs_1p18": 2.87e-8,
+    "max_resolution_rel_diff": 2.19e-16,
+    "max_sens_rel_vs_floor": 3.19e-8,
+    "max_sample_track_rel_vs_fb": 2.45e-7,
+    "max_bb_9mev_cap_err": 8.45e-5,
+    "low_tmax_shards": 5,
+    "overshoot_2500ms_shards": 5,
+    "heating_non_prompt_sample_tracks": "122/160",
+    "defects_documented": 8
+  },
+  "certified_intervals_arb_80dps": {
+    "thm1_gamma_th_deg_nsat_m062": ["2.103666", "2.103667"],
+    "thm1_gamma_th_deg_nsat_m088": ["1.768666", "1.768667"],
+    "thm1_gamma_th_deg_2nsat_m062": ["2.329402", "2.329403"],
+    "thm1_gamma_th_deg_2nsat_m088": ["1.834371", "1.834372"],
+    "thm1_extra_acoustic_2nsat_m062": ["0.242911", "0.242912"],
+    "thm1_fixed_s_Pth_ratio_ye_0p10_to_0p04": ["1.076153", "1.076154"],
+    "thm1_solve_cpp_maxwell_rel_err_2nsat": ["0.445391", "0.445392"],
+    "thm2_buchdahl_compactness_exact": "4/9",
+    "thm2_causal_Cmax": 0.35395,
+    "thm2_M_RR_2p7e14_msun": ["4.0713", "4.0714"],
+    "thm2_M_RR_4p6e14_msun": ["3.1191", "3.1192"],
+    "thm2_M_RR_5p0e14_msun": ["2.9918", "2.9919"],
+    "thm3_L_bb_9mev_13km_1e53_erg_s": ["3.7611", "3.7612"],
+    "thm3_E_rad_30ms_9mev_msun_c2": ["0.00631", "0.00632"],
+    "thm3_E_th_40mev_m062_msun_c2": ["0.0807", "0.0808"],
+    "thm3_E_th_40mev_m088_msun_c2": ["0.1530", "0.1531"],
+    "thm3_T_nu_req_30ms_m062_mev": ["15.84", "15.85"],
+    "thm3_T_nu_req_30ms_m088_mev": ["18.58", "18.59"],
+    "thm3_tau_visc_a002_13km_ms": ["15.05", "15.06"],
+    "thm3_Pi_tcool_over_tvisc_m062_9mev": ["19.12", "19.13"],
+    "thm3_t_cool_40to20_ms": {
+      "m0.62_T6": ["1457.53", "1457.54"],
+      "m0.62_T9": ["287.90", "287.91"],
+      "m0.62_T12": ["91.09", "91.10"],
+      "m0.88_T6": ["2761.25", "2761.26"],
+      "m0.88_T9": ["545.43", "545.44"],
+      "m0.88_T12": ["172.57", "172.58"]
+    }
+  },
+  "read09_corrected_tov_benchmark": {
+    "buggy_mtov_repro_max_rel": 1.52e-4,
+    "buggy_r14_repro_max_km": 0.0005,
+    "corrected_pp_max_dr14_km": 0.0074,
+    "eos": [
+      {"name": "SLy", "Mmax_g": 2.048, "Mmax_ref": 2.049, "Mmax_b": 2.428, "R14_corr": 11.710, "R14_buggy": 11.322, "R14_ref": 11.736, "Mth_BBJ13": 2.939, "Munif_BR16": 2.464},
+      {"name": "APR4", "Mmax_g": 2.188, "Mmax_ref": 2.213, "Mmax_b": 2.658, "R14_corr": 11.318, "R14_buggy": 10.825, "R14_ref": 11.428, "Mth_BBJ13": 2.944, "Munif_BR16": 2.632},
+      {"name": "MPA1", "Mmax_g": 2.456, "Mmax_ref": 2.461, "Mmax_b": 2.995, "R14_corr": 12.436, "R14_buggy": 12.028, "R14_ref": 12.473, "Mth_BBJ13": 3.268, "Munif_BR16": 2.955},
+      {"name": "H4", "Mmax_g": 2.014, "Mmax_ref": 2.032, "Mmax_b": 2.298, "R14_corr": 13.954, "R14_buggy": 14.347, "R14_ref": 13.774, "Mth_BBJ13": 3.221, "Munif_BR16": 2.422},
+      {"name": "ALF2", "Mmax_g": 1.976, "Mmax_ref": 2.086, "Mmax_b": 2.284, "R14_corr": 12.699, "R14_buggy": 12.156, "R14_ref": 13.188, "Mth_BBJ13": 3.058, "Munif_BR16": 2.377},
+      {"name": "MS1", "Mmax_g": 2.753, "Mmax_ref": 2.767, "Mmax_b": 3.303, "R14_corr": 14.924, "R14_buggy": 16.329, "R14_ref": 14.918, "Mth_BBJ13": 3.854, "Munif_BR16": 3.312}
+    ]
+  },
+  "verification": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 sh verify.sh",
+    "tamper_tests": "14/14 PASSED",
+    "privacy_scanner": "irreversible SHA-256 token/prefix/numeric hashes plus structural regexes, skipping .git/ and trace/"
+  },
+  "open_questions": [
+    "3D GRMHD + multi-group neutrino transport predictions of t_coll(m1, m2, chi1, chi2, EOS) robust to resolution and transport closure",
+    "Effect of resolved MRI dynamo, bulk viscosity, fast neutrino flavor conversion, and non-nucleonic phase transitions on HMNS lifetime",
+    "Corrected axisymmetric KEH/CST rotating equilibria integrated with thermodynamically consistent finite-T tabulated EOSs"
+  ]
+}
